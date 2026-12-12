@@ -1,0 +1,20 @@
+{
+  "started_at": "2026-12-12T09:33:51+00:00",
+  "finished_at": "2026-12-12T09:35:44+00:00",
+  "synthetic": false,
+  "history": {
+    "calls": 15,
+    "rows": 15120,
+    "months_written": 30,
+    "pending_ranges": 0,
+    "stopped": null,
+    "errors": [
+      "air_quality/tashkent 2026-11-01..2026-12-12: network: HTTPSConnectionPool(host='air-quality-api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+    ]
+  },
+  "forecast": {
+    "calls": 8,
+    "rows": 1152,
+    "errors": []
+  }
+}
