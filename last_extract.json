@@ -1,0 +1,18 @@
+{
+  "started_at": "2027-01-02T13:44:04+00:00",
+  "finished_at": "2027-01-02T13:44:29+00:00",
+  "synthetic": false,
+  "history": {
+    "calls": 16,
+    "rows": 12672,
+    "months_written": 32,
+    "pending_ranges": 0,
+    "stopped": null,
+    "errors": []
+  },
+  "forecast": {
+    "calls": 8,
+    "rows": 1152,
+    "errors": []
+  }
+}
